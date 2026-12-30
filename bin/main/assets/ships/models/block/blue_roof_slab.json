@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "ships:block/blue_roof",
+    "side": "ships:block/blue_roof",
+    "top": "ships:block/blue_roof"
+  }
+}

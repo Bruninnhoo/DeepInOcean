@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "ships:block/mossy_concrete"
+      },
+      {
+        "model": "ships:block/mossy_concrete",
+        "y": 90
+      },
+      {
+        "model": "ships:block/mossy_concrete",
+        "y": 180
+      },
+      {
+        "model": "ships:block/mossy_concrete",
+        "y": 270
+      },
+      {
+        "model": "ships:block/mossy_concrete",
+        "x": 90
+      },
+      {
+        "model": "ships:block/mossy_concrete",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "ships:block/mossy_concrete",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "ships:block/mossy_concrete",
+        "x": 90,
+        "y": 270
+      }
+    ]
+  }
+}

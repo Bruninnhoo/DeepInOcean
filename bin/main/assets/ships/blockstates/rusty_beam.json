@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "ships:block/rusty_beam",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "ships:block/rusty_beam"
+    },
+    "axis=z": {
+      "model": "ships:block/rusty_beam",
+      "x": 90
+    }
+  }
+}

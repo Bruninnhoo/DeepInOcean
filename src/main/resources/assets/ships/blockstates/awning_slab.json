@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ships:block/awning_slab"
+    },
+    "type=double": {
+      "model": "ships:block/awning"
+    },
+    "type=top": {
+      "model": "ships:block/awning_slab_top"
+    }
+  }
+}

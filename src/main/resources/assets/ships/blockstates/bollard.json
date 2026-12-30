@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ships:block/bollard"
+    },
+    "facing=east": {
+      "model": "ships:block/bollard",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ships:block/bollard",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ships:block/bollard",
+      "y": 270
+    }
+  }
+}

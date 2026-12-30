@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "ships:block/corrugated_rust_slab"
+  }
+}

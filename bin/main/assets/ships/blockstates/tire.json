@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ships:block/tire"
+    },
+    "facing=east": {
+      "model": "ships:block/tire",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ships:block/tire",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ships:block/tire",
+      "y": 270
+    }
+  }
+}

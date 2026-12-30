@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ships:block/port_lamp"
+    },
+    "facing=east": {
+      "model": "ships:block/port_lamp",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ships:block/port_lamp",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ships:block/port_lamp",
+      "y": 270
+    }
+  }
+}

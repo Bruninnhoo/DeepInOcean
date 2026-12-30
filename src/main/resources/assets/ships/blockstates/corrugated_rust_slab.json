@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ships:block/corrugated_rust_slab"
+    },
+    "type=double": {
+      "model": "ships:block/corrugated_rust"
+    },
+    "type=top": {
+      "model": "ships:block/corrugated_rust_slab_top"
+    }
+  }
+}

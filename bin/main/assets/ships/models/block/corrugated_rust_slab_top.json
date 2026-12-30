@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "ships:block/corrugated_rust",
+    "side": "ships:block/corrugated_rust",
+    "top": "ships:block/corrugated_rust"
+  }
+}

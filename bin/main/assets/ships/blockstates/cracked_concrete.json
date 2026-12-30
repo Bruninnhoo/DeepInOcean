@@ -1,0 +1,48 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "ships:block/cracked_concrete",
+        "weight": 4
+      },
+      {
+        "model": "ships:block/cracked_concrete_2",
+        "weight": 2
+      },
+      {
+        "model": "ships:block/cracked_concrete_2",
+        "weight": 2,
+        "y": 90
+      },
+      {
+        "model": "ships:block/cracked_concrete_2",
+        "weight": 2,
+        "y": 180
+      },
+      {
+        "model": "ships:block/cracked_concrete_2",
+        "weight": 2,
+        "y": 270
+      },
+      {
+        "model": "ships:block/cracked_concrete_3",
+        "weight": 2
+      },
+      {
+        "model": "ships:block/cracked_concrete_3",
+        "weight": 2,
+        "y": 90
+      },
+      {
+        "model": "ships:block/cracked_concrete_3",
+        "weight": 2,
+        "y": 180
+      },
+      {
+        "model": "ships:block/cracked_concrete_3",
+        "weight": 2,
+        "y": 270
+      }
+    ]
+  }
+}

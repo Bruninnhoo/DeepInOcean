@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "ships:block/corrugated_rust"
+      },
+      {
+        "model": "ships:block/corrugated_rust_2",
+        "weight": 1
+      },
+      {
+        "model": "ships:block/corrugated_rust_3",
+        "weight": 1
+      }
+    ]
+  }
+}

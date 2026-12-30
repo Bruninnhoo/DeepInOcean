@@ -1,0 +1,7 @@
+{
+  "type": "ships:sea",
+  "generator": {
+    "type": "ships:sea",
+    "biome": "ships:cold_sea"
+  }
+}

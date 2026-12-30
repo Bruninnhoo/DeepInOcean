@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.brunodev.ships.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AbstractBoatMixin", "EntityFluidInteractionMixin", "EntityMixin", "FishingHookMixin", "ItemEntityMixin", "LivingEntityMixin", "PlayerMixin", "ServerGamePacketListenerImplMixin"],
+  "client": ["AbstractBoatRendererMixin", "AtlasSize", "BubbleParticleMixin", "ClientInputMixin", "CameraMixin", "EntityRendererMixin", "FluidRendererMixin", "GlobalSettingsUniformMixin", "HumanoidModelMixin", "ItemEntityRendererMixin", "LightmapRenderStateExtractorMixin", "SkyRendererMixin", "WaterDropParticleMixin", "WeatherEffectRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

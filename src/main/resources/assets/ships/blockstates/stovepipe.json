@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ships:block/stovepipe"
+    },
+    "facing=east": {
+      "model": "ships:block/stovepipe",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ships:block/stovepipe",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ships:block/stovepipe",
+      "y": 270
+    }
+  }
+}

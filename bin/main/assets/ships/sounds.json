@@ -1,0 +1,230 @@
+{
+  "engine": {
+    "subtitle": "subtitles.ships.engine",
+    "sounds": [
+      {
+        "name": "ships:engine",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "engine_worn": {
+    "subtitle": "subtitles.ships.engine_worn",
+    "sounds": [
+      {
+        "name": "ships:engine_worn",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "engine_start": {
+    "subtitle": "subtitles.ships.engine_start",
+    "sounds": [
+      {
+        "name": "ships:engine_start",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "engine_stop": {
+    "subtitle": "subtitles.ships.engine_stop",
+    "sounds": [
+      {
+        "name": "ships:engine_stop",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "alarm": {
+    "subtitle": "subtitles.ships.alarm",
+    "sounds": [
+      {
+        "name": "ships:alarm"
+      }
+    ]
+  },
+  "creak": {
+    "subtitle": "subtitles.ships.creak",
+    "sounds": [
+      {
+        "name": "ships:creak1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "ships:creak2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "ships:creak3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "groan": {
+    "subtitle": "subtitles.ships.groan",
+    "sounds": [
+      {
+        "name": "ships:groan1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "ships:groan2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "slap": {
+    "subtitle": "subtitles.ships.slap",
+    "sounds": [
+      {
+        "name": "ships:slap1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "ships:slap2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "ships:slap3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "sea": {
+    "sounds": [
+      {
+        "name": "ships:sea"
+      }
+    ]
+  },
+  "sea_below": {
+    "sounds": [
+      {
+        "name": "ships:sea_below"
+      }
+    ]
+  },
+  "wave_coming": {
+    "subtitle": "subtitles.ships.wave_coming",
+    "sounds": [
+      {
+        "name": "ships:wave_coming"
+      }
+    ]
+  },
+  "wave_hit": {
+    "subtitle": "subtitles.ships.wave_hit",
+    "sounds": [
+      {
+        "name": "ships:wave_hit"
+      }
+    ]
+  },
+  "flashlight_on": {
+    "subtitle": "subtitles.ships.flashlight",
+    "sounds": [
+      {
+        "name": "ships:flashlight_on"
+      }
+    ]
+  },
+  "flashlight_off": {
+    "subtitle": "subtitles.ships.flashlight",
+    "sounds": [
+      {
+        "name": "ships:flashlight_off"
+      }
+    ]
+  },
+  "gurgle": {
+    "subtitle": "subtitles.ships.gurgle",
+    "sounds": [
+      {
+        "name": "ships:gurgle"
+      }
+    ]
+  },
+  "shriek": {
+    "subtitle": "subtitles.ships.shriek",
+    "sounds": [
+      {
+        "name": "ships:shriek"
+      }
+    ]
+  },
+  "scratch": {
+    "subtitle": "subtitles.ships.scratch",
+    "sounds": [
+      {
+        "name": "ships:scratch"
+      }
+    ]
+  },
+  "hiss": {
+    "subtitle": "subtitles.ships.hiss",
+    "sounds": [
+      {
+        "name": "ships:hiss"
+      }
+    ]
+  },
+  "call": {
+    "subtitle": "subtitles.ships.call",
+    "sounds": [
+      {
+        "name": "ships:call"
+      }
+    ]
+  },
+  "breath": {
+    "subtitle": "subtitles.ships.breath",
+    "sounds": [
+      {
+        "name": "ships:breath"
+      }
+    ]
+  },
+  "knock": {
+    "subtitle": "subtitles.ships.knock",
+    "sounds": [
+      {
+        "name": "ships:knock"
+      }
+    ]
+  },
+  "clicks": {
+    "subtitle": "subtitles.ships.clicks",
+    "sounds": [
+      {
+        "name": "ships:clicks"
+      }
+    ]
+  },
+  "whisper": {
+    "subtitle": "subtitles.ships.whisper",
+    "sounds": [
+      {
+        "name": "ships:whisper1"
+      },
+      {
+        "name": "ships:whisper2"
+      }
+    ]
+  },
+  "zap": {
+    "subtitle": "subtitles.ships.zap",
+    "sounds": [
+      {
+        "name": "ships:zap"
+      }
+    ]
+  },
+  "whistle": {
+    "subtitle": "subtitles.ships.whistle",
+    "sounds": [
+      {
+        "name": "ships:whistle"
+      }
+    ]
+  }
+}

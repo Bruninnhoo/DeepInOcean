@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ships:block/string_lights"
+    },
+    "facing=east": {
+      "model": "ships:block/string_lights",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ships:block/string_lights",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ships:block/string_lights",
+      "y": 270
+    }
+  }
+}
